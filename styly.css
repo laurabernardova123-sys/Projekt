@@ -1,0 +1,28 @@
+h1{
+	color: deeppink;
+	font-size: 42px;
+	font-family: Arial,serif;
+	text-align: center;
+
+ }
+h2{
+	font-size: 26px;
+	font-family: Arial;
+	text-align: center;
+
+ }
+
+h3{
+	font-size: 23px;
+	text-align: left;
+	font-family: Arial;
+ }
+ a{
+  	color: mediumvioletred;
+	font-size: 15px;
+	text-align: left;
+	font-family: Arial;
+ }
+body{
+	background: lightpink;
+ }
